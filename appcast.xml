@@ -5,5 +5,43 @@
         <link>https://updates.archpro.studio/appcast.xml</link>
         <description>Updates for Deselects</description>
         <language>en</language>
+        <item>
+            <title>Version 1.0</title>
+            <pubDate>Sun, 20 Dec 2026 21:51:29 +0000</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>Deselects 1.0</h2>
+
+<p>It's here. Version one. The real one. Thank you, sincerely, for being the kind of person who owns so many Final Cut Pro templates that you needed an app to manage them. I am that person too. This is for us.</p>
+
+<p>Deselects turns your third-party titles, effects, transitions, generators and LUTs on and off, so Final Cut Pro only loads what today's edit actually needs. Not the 400 lower thirds you bought in a bundle in 2021 and have used twice.</p>
+
+<h3>What's in 1.0</h3>
+<ul>
+    <li><b>Turn packs on and off.</b> One click. Off packs move out of the folders Final Cut and Motion look in, and back again when you want them. Nothing is ever deleted, except to the Trash, and only when you ask.</li>
+    <li><b>LUTs too.</b> Custom and camera LUTs, by folder, by camera, or one at a time. With actual previews, so you can stop guessing what "Teal_Orange_v3_FINAL" looks like.</li>
+    <li><b>See what your projects use.</b> Deselects reads Final Cut's library backups (never your libraries) to show which libraries use each pack, and which packs nothing uses at all. Those ones know what they did.</li>
+    <li><b>Collections and workspaces.</b> Group packs however your brain works, then save a whole setup as a workspace and switch to it in one go. Wedding mode. Corporate mode. Music video mode, which is all the glitch transitions.</li>
+    <li><b>Needs Attention.</b> Finds packs installed twice, packs with nothing inside, and packs that are secretly the same files as another pack.</li>
+    <li><b>Install by drag and drop.</b> Drop a folder, a zip or some LUTs on the window and Deselects puts them where they go. No more spelunking through ~/Movies.</li>
+    <li><b>Back up and move to a new Mac.</b> Save every pack, on or off, with your collections and names, then import it on another Mac and choose what comes over. It even tells you which fonts the new Mac is missing.</li>
+    <li><b>Waits for Final Cut.</b> If Final Cut Pro or Motion is open, your changes wait until it quits, or Deselects can restart it for you.</li>
+    <li><b>Undo, renaming, a menu bar item</b> for switching workspaces without opening the window, and a Dock icon in the color of your choosing. Priorities.</li>
+</ul>
+
+<h3>The nerdy bits</h3>
+<p>100% Swift, no web views, about 14 MB. Built for Apple silicon (Intel Macs welcome too), macOS Sonoma 14.4 or later. It runs at 60fps, because a utility app that stutters is just a different kind of slow, and I refuse.</p>
+
+<h3>The money bit</h3>
+<p>Try everything free for 14 days. After that it's $19, once, for 3 Macs, with free updates for all of 1.x. No subscription. Moving your license to a different Mac is easy, because you shouldn't need to email anyone to get a new laptop. If you don't buy, you can still browse, rename and back up your packs; you just can't switch them.</p>
+
+<p>If something breaks, or you have an idea, or you just want to tell me how many title packs you own (no judgment, see above), I genuinely want to hear it.</p>
+
+<p>— Andrew</p>
+            ]]></description>
+            <enclosure url="https://github.com/darkdriving/deselects-updates/releases/download/v1.0/Deselects.dmg" type="application/octet-stream" sparkle:edSignature="QnNgEQoJaioTnwadWv793V57wuPY55A24CbUu4nlI7Xf3Kw2uJHG9IHZN6t54V8xWhbahYgrT85kydRQNnBYDQ==" length="10516354" />
+        </item>
     </channel>
 </rss>
